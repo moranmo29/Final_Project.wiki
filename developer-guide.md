@@ -28,7 +28,7 @@ In order to compile this project-code you will need to install:
 1. 'Android Studio 2.2.3' - https://developer.android.com/studio/index.html
 <br>
 2. 'Genymotion' - Android emulator for app developers & testers. - https://www.genymotion.com/
-<br/>Compile, build and run.
+<br/>Import project into Android Studio, Compile, build and run.
 ##Checking 
 ##New version
 ##Bugs 
