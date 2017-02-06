@@ -1,8 +1,4 @@
-###Tasks
-- Find a subject for the project and the academic supervisor.
-- Add the project to http://projects.jce.ac.il/moodle/
-- Fill "report starting"
-
+###Iteration 0 - Starting
 | #        |           Task                       |           Status            |
 |----------|---------------------------------------|----------------------------------|
 |    1     |Find a subject for the project and the academic supervisor. | Completed|
