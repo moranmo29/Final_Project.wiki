@@ -15,9 +15,10 @@ Welcome to Final_Project wiki.
 - Price list
 - Inventory management
 
-# [code project](https://github.com/moranmo29/Final_Project )
-
-Product management and marketing application
-
+####[Code project](https://github.com/moranmo29/Final_Project )
+####[Development](https://github.com/moranmo29/Final_Project/wiki/Development)
+####[Iteration 0 - Starting](https://github.com/moranmo29/Final_Project/wiki/) 
+####[Iteration 1 - Offer](https://github.com/moranmo29/Final_Project/wiki/) 
+####[Iteration 2 - Prototype](https://github.com/moranmo29/Final_Project/wiki/) 
 ##Demo[SOON]
 You can download the demo apk from [here](/demo/Myd.apk) .
