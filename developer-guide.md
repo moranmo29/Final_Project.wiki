@@ -1,7 +1,7 @@
 ##Project code
-Development environment:
+<b>Development environment:</b>
 <br>- Android Studio 2.2.3
-<br>Android device emulator:
+<br><b>Android device emulator:</b>
 <br>- Genymotion 
 <br>The code is managed on 'github', and written the following languages:
 - Java
