@@ -1,8 +1,8 @@
 ##Iteration 1 - Offer
 
 ###Risks management
-| #        |           Risk                       |           Severity            |           Possible response     |
-|----------|--------------------------------------|-------------------------------|---------------------------------|
+| #        |           Risk                   |           Severity            |           Possible response     |
+|----------|----------------------------------|-------------------------------|---------------------------------|
 |    1     |Lack of time                          | medium                        | Working with a prepared Schedule | 
 |    2     |The app does not fit the customer's mobile device| medium|Check the client operating system | 
 |    3     |Communication problem|hard |Ensuring reliability of the server |
