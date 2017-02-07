@@ -3,7 +3,7 @@
 ###Iteration goals:
 | #        |           Title                       |           Description            |
 |----------|---------------------------------------|----------------------------------|
-|    1     |Understanding customer requirements and make a sketch app | create initial environment for the user|
+|    1     |Understanding customer requirements and make a sketch app | Prepare document requirements and sketch|
 |    2     |Preparing development environment|Installing Android Studio and emulator |
 
 ### Relevant diagrams - Flowchart screens
