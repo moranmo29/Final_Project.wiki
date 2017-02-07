@@ -26,7 +26,8 @@ create initial environment for the user (Visual layer).
 - [Trello](https://trello.com/b/cgVQRDJg/myd-finalproject)
 
 ### Relevant diagrams - Wireframe 
-![Wireframe](https://github.com/moranmo29/Final_Project/blob/master/screenshots/Wireframe_app.png)
+[![Wireframe](https://github.com/moranmo29/Final_Project/blob/master/screenshots/Wireframe_app.png)]
+(https://github.com/moranmo29/Final_Project/blob/master/screenshots/Wireframe_app.png)
 
 ### Goals for the next round (Iteration 3 - Building)
 In this round i will complete those following tasks:
