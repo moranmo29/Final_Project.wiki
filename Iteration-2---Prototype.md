@@ -27,7 +27,7 @@ create initial environment for the user (Visual layer).
 
 ### Relevant diagrams - Wireframe 
 [![Wireframe](https://github.com/moranmo29/Final_Project/blob/master/screenshots/Wireframe_app.png)]
-(https://github.com/moranmo29/Final_Project/blob/master/screenshots/Wireframe_app.png)
+(https://raw.githubusercontent.com/moranmo29/Final_Project/master/screenshots/Wireframe_app.png)
 
 ### Goals for the next round (Iteration 3 - Building)
 In this round i will complete those following tasks:
