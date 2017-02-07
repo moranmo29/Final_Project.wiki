@@ -1,5 +1,8 @@
 ##Iteration 1 - Offer
 
+###Flowchart screens
+![Flowchart](https://github.com/moranmo29/Final_Project/blob/master/screenshots/%E2%80%8F%E2%80%8FFlowchart%20screens.png)
+
 ###Risks management
 | #        |           Risk                   |           Severity            |           Possible response     |
 |----------|----------------------------------|-------------------------------|---------------------------------|
