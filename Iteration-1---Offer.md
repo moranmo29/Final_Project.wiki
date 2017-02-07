@@ -1,6 +1,16 @@
 ##Iteration 1 - Offer
 
-###Flowchart screens
+### Goals for the next round (Iteration 2 - Prototype)
+In this round i will complete those following tasks:
+<br>
+
+| #        |           Goals                       |           Description            |
+|----------|---------------------------------------|----------------------------------|
+|    1     |Write initial version - Product management and marketing app | create initial environment for the user|
+|    2     |Research on servers|Finding the proper server (database) |
+|    3     |connect app to server| connect initial version with server |
+
+### Relevant diagrams - Flowchart screens
 ![Flowchart](https://github.com/moranmo29/Final_Project/blob/master/screenshots/%E2%80%8F%E2%80%8FFlowchart%20screens.png)
 
 ###Risks management
@@ -13,6 +23,5 @@
 |    5     |Lack of knowledge and development of Android Enough |hard |Finding time to learn the language | 
 |    6     |Hebrew language support |medium|Research and keeping conventions | 
 
-
-###User Requirement Document
-[soon]
+###Tasks Status
+- [Trello](https://trello.com/b/cgVQRDJg/myd-finalproject)
