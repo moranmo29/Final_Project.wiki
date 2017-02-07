@@ -5,10 +5,6 @@
 |----------|---------------------------------------|----------------------------------|
 |    1     |Understanding customer requirements and make a sketch app | create initial environment for the user|
 |    2     |Preparing development environment|Installing Android Studio and emulator |
-|    3     |Write Login page| Visual layer for the customer |
-|    4     |Write Registration page| Visual layer for the customer |
-|    5     |Write Reset Password page| Visual layer for the customer |
-|    6     |Write Menu page| Visual layer for the customer |
 
 ### Relevant diagrams - Flowchart screens
 ![Flowchart](https://github.com/moranmo29/Final_Project/blob/master/screenshots/%E2%80%8F%E2%80%8FFlowchart%20screens.png)
