@@ -1,14 +1,14 @@
 ##Iteration 1 - Offer
 
-### Goals for the next round (Iteration 2 - Prototype)
-In this round i will complete those following tasks:
-<br>
-
-| #        |           Goals                       |           Description            |
+###Iteration goals:
+| #        |           Title                       |           Description            |
 |----------|---------------------------------------|----------------------------------|
-|    1     |Write initial version - Product management and marketing app | create initial environment for the user|
-|    2     |Research on servers|Finding the proper server (database) |
-|    3     |connect app to server| connect initial version with server |
+|    1     |Understanding customer requirements and make a sketch app | create initial environment for the user|
+|    2     |Preparing development environment|Installing Android Studio and emulator |
+|    3     |Write Login page| Visual layer for the customer |
+|    4     |Write Registration page| Visual layer for the customer |
+|    5     |Write Reset Password page| Visual layer for the customer |
+|    6     |Write Menu page| Visual layer for the customer |
 
 ### Relevant diagrams - Flowchart screens
 ![Flowchart](https://github.com/moranmo29/Final_Project/blob/master/screenshots/%E2%80%8F%E2%80%8FFlowchart%20screens.png)
@@ -25,3 +25,13 @@ In this round i will complete those following tasks:
 
 ###Tasks Status
 - [Trello](https://trello.com/b/cgVQRDJg/myd-finalproject)
+
+### Goals for the next round (Iteration 2 - Prototype)
+In this round i will complete those following tasks:
+<br>
+
+| #        |           Goals                       |           Description            |
+|----------|---------------------------------------|----------------------------------|
+|    1     |Write initial version - Product management and marketing app | create initial environment for the user|
+|    2     |Research on servers|Finding the proper server (database) |
+|    3     |connect app to server| connect initial version with server |
