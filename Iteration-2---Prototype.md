@@ -5,7 +5,7 @@ create initial environment for the user (Visual layer).
 
 | #        |           Title                       | Estimate Time (hours)|
 |----------|---------------------------------------|------------------|
-|    1     |Write Login page| 7|
+|    1     |Write Login page| 10|
 |    2     |Write Registration page|7|
 |    3     |Write Reset Password page|2|
 |    4     |Write Menu page|9|
