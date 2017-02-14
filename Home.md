@@ -18,7 +18,7 @@ Welcome to Final_Project wiki.
 ####[Code project](https://github.com/moranmo29/Final_Project )
 ####[Development](https://github.com/moranmo29/Final_Project/wiki/Development)
 ####[Iteration 0 - Starting](https://github.com/moranmo29/Final_Project/wiki/Iteration-0----Starting) 
-####[Iteration 1 - Offer](https://github.com/moranmo29/Final_Project/wiki/Iteration-1---Offer) 
+####[Iteration 1 - Propsal](https://github.com/moranmo29/Final_Project/wiki/Iteration-1---Propsal) 
 ####[Iteration 2 - Prototype](https://github.com/moranmo29/Final_Project/wiki/Iteration-2---Prototype) 
 ####[Iteration 3 - Instructor](https://github.com/moranmo29/Final_Project/wiki/Iteration-3---Instructor)
 ##Demo[SOON]
