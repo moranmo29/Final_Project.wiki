@@ -1,4 +1,4 @@
-##Iteration 3 - Building
+##Iteration 3 - Instructor
 
 ### Relevant diagram
 [![LoginProcess](https://github.com/moranmo29/Final_Project/blob/master/screenshots/Auth%20Flow.png)]
