@@ -20,5 +20,6 @@ Welcome to Final_Project wiki.
 ####[Iteration 0 - Starting](https://github.com/moranmo29/Final_Project/wiki/Iteration-0----Starting) 
 ####[Iteration 1 - Offer](https://github.com/moranmo29/Final_Project/wiki/Iteration-1---Offer) 
 ####[Iteration 2 - Prototype](https://github.com/moranmo29/Final_Project/wiki/Iteration-2---Prototype) 
+####[Iteration 3 - Building](https://github.com/moranmo29/Final_Project/wiki/Iteration-3---Building)
 ##Demo[SOON]
 You can download the demo apk from [here](/demo/Myd.apk) .
