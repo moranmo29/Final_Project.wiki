@@ -1,4 +1,4 @@
-##Iteration 1 - Offer
+##Iteration 1 - Propsal
 
 ###Iteration goals:
 | #        |           Title                       |           Description            |
