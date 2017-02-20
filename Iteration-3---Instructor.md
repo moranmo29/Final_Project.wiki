@@ -10,11 +10,11 @@ Building logic layer for user
 | #        |           Title                       | Details|
 |----------|---------------------------------------|------------------|
 |    1     |Implement 'Registration' page|Completed|
-|    2     |Implement 'Login' page|Working|
-|    3     |Implement 'Reset Password' page|-|
-|    4     |Implement 'Menu' page|-|
-|    5     |Implement 'Setting' page|-|
-|    7     |Implement 'Suppliers' page|-|
+|    2     |Implement 'Login' page|Completed|
+|    3     |Implement 'Reset Password' page|Completed|
+|    4     |Implement 'Menu' page|Completed|
+|    5     |Implement 'Setting' page|Completed|
+|    7     |Implement 'Suppliers' page|Working|
 |    8     |Implement 'Costs' page|-|
 |    9     |Implement 'Orders' page|-|
 |    10     |Implement 'Shops' marketing page|-|
