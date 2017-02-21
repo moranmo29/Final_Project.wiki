@@ -5,7 +5,7 @@
 (https://github.com/moranmo29/Final_Project/blob/master/screenshots/Auth%20Flow.png)
 
 ###Iteration goals:
-Building logic layer for user
+logic layer for user
 
 | #        |           Title                       | Details|
 |----------|---------------------------------------|------------------|
