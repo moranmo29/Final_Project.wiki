@@ -4,8 +4,7 @@
 [![LoginProcess](https://github.com/moranmo29/Final_Project/blob/master/screenshots/Auth%20Flow.png)]
 (https://github.com/moranmo29/Final_Project/blob/master/screenshots/Auth%20Flow.png)
 
-###Iteration goals:
-logic layer for user
+###Iteration goals: logic layer 
 
 | #        |           Title                       | Details|
 |----------|---------------------------------------|------------------|
