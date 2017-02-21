@@ -8,7 +8,7 @@
 - xml
 - Sql
 - Firebase
-<br> [link] soon <br/>
+
 
 ##License 
 This code is open-source, under the copy-rights "Y.M Daniel LTD".
