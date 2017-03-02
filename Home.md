@@ -15,6 +15,9 @@ Welcome to Final_Project wiki.
 - Price list
 - Inventory management
 
+The app stores the data in 'firebase' - a cloud,
+so user can access his personal data from any android device using the same login.
+
 ####[Code project](https://github.com/moranmo29/Final_Project )
 ####[Development](https://github.com/moranmo29/Final_Project/wiki/Development)
 ####[Iteration 0 - Starting](https://github.com/moranmo29/Final_Project/wiki/Iteration-0----Starting) 
