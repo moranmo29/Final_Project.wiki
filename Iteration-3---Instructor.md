@@ -11,7 +11,7 @@
 |    1     |Implement 'Registration' page|Completed|
 |    2     |Implement 'Login' page|Completed|
 |    3     |Implement 'Reset Password' page|Completed|
-|    4     |Implement 'Menu' page|Working|
+|    4     |Implement 'Menu' page|Completed|
 |    5     |Implement 'Setting' page|Completed|
 |    7     |Implement 'Suppliers' page|Working|
 |    8     |Implement 'Costs' page|-|
