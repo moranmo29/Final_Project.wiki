@@ -1,10 +1,9 @@
-##Iteration 3 - Instructor
+## Iteration 3 - Instructor
 
-### Relevant diagram
-[![LoginProcess](https://github.com/moranmo29/Final_Project/blob/master/screenshots/Auth%20Flow.png)]
-(https://github.com/moranmo29/Final_Project/blob/master/screenshots/Auth%20Flow.png)
+### Relevant diagram <br>
+[![LoginProcess](https://github.com/moranmo29/Final_Project/blob/master/screenshots/Auth%20Flow.png)](https://github.com/moranmo29/Final_Project/blob/master/screenshots/Auth%20Flow.png)
 
-###Iteration goals: logic layer 
+### Iteration goals: logic layer <br>
 
 | #        |           Title                       | Details|
 |----------|---------------------------------------|------------------|
@@ -23,7 +22,7 @@
 |    14     |Implement 'Inventory Status' page|-|
 
 
-###Tasks Status
+### Tasks Status
 - [Trello](https://trello.com/b/cgVQRDJg/myd-finalproject)
 
 ### Goals for the next round (Iteration 4 - transmission)
