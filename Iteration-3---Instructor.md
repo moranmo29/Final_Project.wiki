@@ -13,9 +13,9 @@
 |    3     |Implement 'Reset Password' page|Completed|
 |    4     |Implement 'Menu' page|Completed|
 |    5     |Implement 'Setting' page|Completed|
-|    7     |Implement 'Suppliers' page|Working|
-|    8     |Implement 'Costs' page|-|
-|    9     |Implement 'Orders' page|-|
+|    7     |Implement 'Suppliers' page|Completed|
+|    8     |Implement 'Costs' page|Completed|
+|    9     |Implement 'Orders' page|Working|
 |    10     |Implement 'Shops' marketing page|-|
 |    11     |Implement 'ToDo' page|-|
 |    12     |Implement 'Barcode' page|-|
