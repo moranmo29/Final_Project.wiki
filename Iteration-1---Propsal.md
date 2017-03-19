@@ -1,6 +1,6 @@
 ##Iteration 1 - Propsal
 
-###Iteration goals:
+### Iteration goals: <br>
 | #        |           Title                       |           Description            |
 |----------|---------------------------------------|----------------------------------|
 |    1     |Understanding customer requirements and make a sketch app | Prepare document requirements and sketch|
@@ -9,7 +9,7 @@
 ### Relevant diagrams - Flowchart screens
 ![Flowchart](https://github.com/moranmo29/Final_Project/blob/master/screenshots/%E2%80%8F%E2%80%8FFlowchart%20screens.png)
 
-###Risks management
+### Risks management <br>
 | #        |           Risk                   |           Severity            |           Possible response     |
 |----------|----------------------------------|-------------------------------|---------------------------------|
 |    1     |Lack of time                          | medium                        | Working with a prepared Schedule | 
@@ -19,7 +19,7 @@
 |    5     |Lack of knowledge and development of Android Enough |hard |Finding time to learn the language | 
 |    6     |Hebrew language support |medium|Research and keeping conventions | 
 
-###Tasks Status
+### Tasks Status
 - [Trello](https://trello.com/b/cgVQRDJg/myd-finalproject)
 
 ### Goals for the next round (Iteration 2 - Prototype)
