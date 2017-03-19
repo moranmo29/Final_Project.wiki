@@ -5,7 +5,7 @@ Welcome to Final_Project wiki.
 <br>can help you control, organize and manage the production of your product.
 <br>
 <br>
-##Features:
+## Features:
 - Suppliers data management
 - Costs
 - Manage orders
@@ -18,11 +18,11 @@ Welcome to Final_Project wiki.
 The app stores the data in 'firebase' - a cloud,
 so user can access his personal data from any android device using the same login.
 
-####[Code project](https://github.com/moranmo29/Final_Project )
-####[Development](https://github.com/moranmo29/Final_Project/wiki/Development)
-####[Iteration 0 - Starting](https://github.com/moranmo29/Final_Project/wiki/Iteration-0----Starting) 
-####[Iteration 1 - Propsal](https://github.com/moranmo29/Final_Project/wiki/Iteration-1---Propsal) 
-####[Iteration 2 - Prototype](https://github.com/moranmo29/Final_Project/wiki/Iteration-2---Prototype) 
-####[Iteration 3 - Instructor](https://github.com/moranmo29/Final_Project/wiki/Iteration-3---Instructor)
-##Demo[SOON]
+#### [Code project](https://github.com/moranmo29/Final_Project )
+#### [Development](https://github.com/moranmo29/Final_Project/wiki/Development)
+#### [Iteration 0 - Starting](https://github.com/moranmo29/Final_Project/wiki/Iteration-0----Starting) 
+#### [Iteration 1 - Propsal](https://github.com/moranmo29/Final_Project/wiki/Iteration-1---Propsal) 
+#### [Iteration 2 - Prototype](https://github.com/moranmo29/Final_Project/wiki/Iteration-2---Prototype) 
+#### [Iteration 3 - Instructor](https://github.com/moranmo29/Final_Project/wiki/Iteration-3---Instructor)
+## Demo[SOON]
 You can download the demo apk from [here](/demo/Myd.apk) .
