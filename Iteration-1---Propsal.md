@@ -1,4 +1,4 @@
-##Iteration 1 - Propsal
+## Iteration 1 - Propsal
 
 ### Iteration goals: <br>
 | #        |           Title                       |           Description            |
