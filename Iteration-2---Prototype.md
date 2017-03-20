@@ -1,6 +1,6 @@
-##Iteration 2 - Prototype
+## Iteration 2 - Prototype
 
-###Iteration goals:
+### Iteration goals:
 create initial environment for the user (Visual layer).
 
 | #        |           Title                       | Estimate Time (hours)|
@@ -22,7 +22,7 @@ create initial environment for the user (Visual layer).
 |    15     |Research on the server|11|
 |    16     |Connect app to server| 4|
 
-###Tasks Status
+### Tasks Status
 - [Trello](https://trello.com/b/cgVQRDJg/myd-finalproject)
 
 ### Relevant diagrams - Wireframe 
