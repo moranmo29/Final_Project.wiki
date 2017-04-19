@@ -26,13 +26,12 @@ THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND 
 In order to compile this project-code you will need to install:
 <br>
 1. 'Android Studio 2.2.3' - https://developer.android.com/studio/index.html
-<br>
 2. 'Genymotion' - Android emulator for app developers & testers. - https://www.genymotion.com/
-<br/>Import project into Android Studio, Compile, build and run.
-## Checking 
-## New version
-## Bugs 
-Bugs list:<br> 
+<br/>Import project into Android Studio, Compile, build and run.<br>
+## Checking <br>
+## New version <br>
+## Bugs <br>
+Bugs list:<br>
 [link](http://scribbless.com/lists/list/328564) <br/>
 
 
