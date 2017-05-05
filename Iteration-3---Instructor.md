@@ -15,9 +15,9 @@
 |    7     |Implement 'Suppliers' page|Completed|
 |    8     |Implement 'Costs' page|Completed|
 |    9     |Implement 'Orders' page|Completed|
-|    10     |Implement 'Shops' marketing page|Working|
-|    11     |Implement 'ToDo' page|-|
-|    12     |Implement 'Barcode' page|-|
+|    10     |Implement 'Shops' marketing page|Completed|
+|    11     |Implement 'ToDo' page|Completed|
+|    12     |Implement 'Barcode' page|Working|
 |    13     |Implement 'Price' page|-|
 |    14     |Implement 'Inventory Status' page|-|
 
