@@ -17,9 +17,9 @@
 |    9     |Implement 'Orders' page|Completed|
 |    10     |Implement 'Shops' marketing page|Completed|
 |    11     |Implement 'ToDo' page|Completed|
-|    12     |Implement 'Barcode' page|Working|
-|    13     |Implement 'Price' page|-|
-|    14     |Implement 'Inventory Status' page|-|
+|    12     |Implement 'Barcode: Inventory Status' page|Completed|
+|    13     |Implement 'Price' page|Working|
+|    14     |Implement 'Calculate earnings' page|-|
 
 
 ### Tasks Status
