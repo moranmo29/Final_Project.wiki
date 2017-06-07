@@ -7,7 +7,7 @@
 |    2     |Preparing development environment|Installing Android Studio and emulator |
 
 ### Relevant diagrams - Flowchart screens
-![Flowchart](https://github.com/moranmo29/Final_Project/blob/master/screenshots/%E2%80%8F%E2%80%8FFlowchart%20screens.png)
+![Flowchart](https://github.com/moranmo29/Final_Project/blob/master/screenshots/Flowchart.png)
 
 ### Risks management <br>
 | #        |           Risk                   |           Severity            |           Possible response     |
