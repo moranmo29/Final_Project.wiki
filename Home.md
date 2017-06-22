@@ -5,9 +5,8 @@ Welcome to Final_Project wiki.
 <br>can help you control, organize and manage the production of your product.
 <br>
 <br>
-## Features:
 <img src="https://github.com/moranmo29/Final_Project/blob/master/screenshots/all_screens_gif.gif" align="right" height="350"/>
-
+## Features:
 - Suppliers data management
 - Costs
 - Manage orders
