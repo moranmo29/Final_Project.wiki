@@ -5,7 +5,6 @@ Welcome to Final_Project wiki.
 <br>can help you control, organize and manage the production of your product.
 <br>
 <br>
-<img src="https://github.com/moranmo29/Final_Project/blob/master/screenshots/all_screens_gif.gif" align="right" height="350"/>
 ## Features:
 - Suppliers data management
 - Costs
@@ -18,6 +17,9 @@ Welcome to Final_Project wiki.
 
 The app stores the data in 'firebase' - a cloud,
 so user can access his personal data from any android device using the same login.
+
+## App Screens:
+<img src="https://github.com/moranmo29/Final_Project/blob/master/screenshots/all_screens_gif.gif" height="350"/>
 
 #### [Code project](https://github.com/moranmo29/Final_Project )
 #### [Development](https://github.com/moranmo29/Final_Project/wiki/Development)
