@@ -21,7 +21,10 @@
 |    13     |Implement 'Price' page|Completed|
 |    14     |Implement 'Calculate earnings' page|Completed|
 
-
+### Example - 'Costs activity' - How Does It Work? <br>
+flow diagram of the development process:<br>
+[![ListView](https://github.com/moranmo29/Final_Project/blob/master/screenshots/flow_diagram_listView.png)](https://github.com/moranmo29/Final_Project/blob/master/screenshots/flow_diagram_listView.png)
+ 
 ### Tasks Status
 - [Trello](https://trello.com/b/cgVQRDJg/myd-finalproject)
 
