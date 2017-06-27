@@ -22,7 +22,7 @@
 |    14     |Implement 'Calculate earnings' page|Completed|
 
 ### Firebase database
-<br>Example - how the app data stored in Firebase (Costs):<br>
+Example - how the app data stored in Firebase (Costs):<br><br>
 [![Costs datastore](https://github.com/moranmo29/Final_Project/blob/master/screenshots/CostsFirebaseDiagram.png)](https://github.com/moranmo29/Final_Project/blob/master/screenshots/CostsFirebaseDiagram.png)
  
 ### Tasks Status
