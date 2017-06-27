@@ -21,9 +21,9 @@
 |    13     |Implement 'Price' page|Completed|
 |    14     |Implement 'Calculate earnings' page|Completed|
 
-### Example - How Does It Work? <br>
-flow diagram of the development process:<br>
-[![ListView](https://github.com/moranmo29/Final_Project/blob/master/screenshots/flow_diagram_listView.png)](https://github.com/moranmo29/Final_Project/blob/master/screenshots/flow_diagram_listView.png)
+### Firebase database
+<br>Example - how the app data stored in Firebase (Costs):<br>
+[![Costs datastore](https://github.com/moranmo29/Final_Project/blob/master/screenshots/CostsFirebaseDiagram.png)](https://github.com/moranmo29/Final_Project/blob/master/screenshots/CostsFirebaseDiagram.png)
  
 ### Tasks Status
 - [Trello](https://trello.com/b/cgVQRDJg/myd-finalproject)
