@@ -2,11 +2,9 @@
 
 The product will be implemented via:
 <br>
--Java
-<br>
--Xml
-<br>
--Sql
+* Java
+* Xml
+* Sql
 
 ## Tools
 [![ANDROID STUDIO](https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Android_Studio_icon.svg/40px-Android_Studio_icon.svg.png?uselang=he)](https://developer.android.com/studio/index.html)<br>
